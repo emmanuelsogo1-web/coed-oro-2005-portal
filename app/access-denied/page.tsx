@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function AccessDenied(){return <main className="loginShell"><section className="loginCard"><div className="loginIcon">!</div><h1>Administrator access required</h1><p>Your account is signed in, but it does not have an active COED Oro 2005 Set administrator profile. Contact the General Coordinator or system administrator.</p><Link className="accessLink" href="/login">Return to sign in</Link></section></main>}
